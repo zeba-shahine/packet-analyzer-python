@@ -1,0 +1,10 @@
+# Python Packet Analyzer – dependencies
+#
+# dpkt is a fast, lightweight library for decoding network packets.
+# It handles all the binary header parsing (Ethernet, IP, TCP, UDP) that
+# the original C++ code did manually using struct offsets.
+#
+# Install with:
+#   pip install -r requirements.txt
+
+dpkt==1.9.8
