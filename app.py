@@ -1,9 +1,9 @@
-"""
+""""
 app.py
 ------
 Streamlit web interface for the Python Packet Analyzer.
 Run with: streamlit run app.py
-"""
+""""
 
 import streamlit as st
 import socket
